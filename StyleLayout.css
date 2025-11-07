@@ -1,0 +1,432 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.Outer {
+  width: 100%;
+  height: 25vh;
+  display: flex;
+}
+.Center {
+  width: 25%;
+  height: 100%;
+}
+.Broken {
+  width: 100%;
+  height: 5%;
+  display: flex;
+  justify-content: space-between;
+}
+.First-Portion {
+  width: 20%;
+  height: 100%;
+  background-color: sandybrown;
+}
+.Second-Portion {
+  width: 25%;
+  height: 100%;
+  background-color: seagreen;
+}
+.Block {
+  width: 100%;
+  height: 35%;
+  background-color: blue;
+}
+.Left-Split {
+  width: 100%;
+  height: 30%;
+  display: flex;
+}
+.Right-Split {
+  width: 100%;
+  height: 30%;
+  display: flex;
+}
+.First-Part {
+  width: 20%;
+  height: 100%;
+  background-color: blueviolet;
+}
+.Second-Part {
+  width: 80%;
+  height: 100%;
+  background-color: red;
+}
+.High {
+  width: 100%;
+  height: 15%;
+  background-color: aqua;
+}
+.Mid {
+  width: 100%;
+  height: 75%;
+  display: flex;
+}
+.Left {
+  width: 85%;
+  height: 100%;
+  background-color: silver;
+}
+.Right {
+  width: 15%;
+  height: 100%;
+  background-color: gold;
+}
+.Low {
+  width: 100%;
+  height: 10%;
+  background-color: forestgreen;
+}
+.Bulk {
+  width: 100%;
+  height: 80%;
+  display: flex;
+}
+.Left-Column {
+  width: 5%;
+  height: 75%;
+  background-color: maroon;
+}
+.Ropes {
+  width: 90%;
+  height: 100%;
+}
+.Feed {
+  width: 100%;
+  height: 12.5%;
+  display: flex;
+}
+.Shorter {
+  width: 5%;
+  height: 100%;
+  background-color: cornflowerblue;
+}
+.Longer {
+  width: 95%;
+  height: 100%;
+  background-color: orange;
+}
+.Right-Column {
+  width: 5%;
+  height: 65%;
+}
+.Smaller {
+  width: 100%;
+  height: 40%;
+  background-color: lawngreen;
+}
+.Bigger {
+  width: 100%;
+  height: 60%;
+  background-color: cadetblue;
+}
+.Tip {
+  width: 100%;
+  height: 5%;
+  background-color: coral;
+}
+.Blockade {
+  width: 100%;
+  height: 20%;
+  display: flex;
+}
+.Brick {
+  width: 70%;
+  height: 100%;
+  background-color: fuchsia;
+}
+.Start {
+  width: 60%;
+  height: 100%;
+  background-color: darkolivegreen;
+}
+.Builds {
+  width: 100%;
+  height: 25%;
+  display: flex;
+}
+.Edges {
+  width: 30%;
+  height: 100%;
+}
+.Core {
+  width: 40%;
+  height: 100%;
+  background-color: salmon;
+}
+.Segment {
+  width: 35%;
+  height: 100%;
+  background-color: blue;
+}
+.Square {
+  width: 100%;
+  height: 45%;
+  background-color: cadetblue;
+  display: flex;
+}
+.Odd {
+  width: 100%;
+  height: 18%;
+  background-color: yellow;
+}
+.Clump {
+  width: 75%;
+  height: 100%;
+  background-color: orange;
+}
+.Remains {
+  width: 25%;
+  height: 100%;
+}
+.Batch {
+  width: 100%;
+  height: 50%;
+  display: flex;
+}
+.Tiny {
+  width: 100%;
+  height: 2%;
+  background-color: turquoise;
+}
+.Most {
+  width: 50%;
+  height: 100%;
+  background-color: violet;
+}
+.Big {
+  width: 100%;
+  height: 90%;
+  display: flex;
+}
+.Bit {
+  width: 20%;
+  height: 5%;
+  background-color: forestgreen;
+}
+.Window {
+  width: 100%;
+  height: 70%;
+  display: flex;
+}
+.Bottom {
+  width: 25%;
+  height: 25vh;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.Outer {
+  width: 100%;
+  height: 25vh;
+  display: flex;
+}
+.Center {
+  width: 25%;
+  height: 100%;
+}
+.Broken {
+  width: 100%;
+  height: 5%;
+  display: flex;
+  justify-content: space-between;
+}
+.First-Portion {
+  width: 20%;
+  height: 100%;
+  background-color: sandybrown;
+}
+.Second-Portion {
+  width: 25%;
+  height: 100%;
+  background-color: seagreen;
+}
+.Block {
+  width: 100%;
+  height: 35%;
+  background-color: blue;
+}
+.Left-Split {
+  width: 100%;
+  height: 30%;
+  display: flex;
+}
+.Right-Split {
+  width: 100%;
+  height: 30%;
+  display: flex;
+}
+.First-Part {
+  width: 20%;
+  height: 100%;
+  background-color: blueviolet;
+}
+.Second-Part {
+  width: 80%;
+  height: 100%;
+  background-color: red;
+}
+.High {
+  width: 100%;
+  height: 15%;
+  background-color: aqua;
+}
+.Mid {
+  width: 100%;
+  height: 75%;
+  display: flex;
+}
+.Left {
+  width: 85%;
+  height: 100%;
+  background-color: silver;
+}
+.Right {
+  width: 15%;
+  height: 100%;
+  background-color: gold;
+}
+.Low {
+  width: 100%;
+  height: 10%;
+  background-color: forestgreen;
+}
+.Bulk {
+  width: 100%;
+  height: 80%;
+  display: flex;
+}
+.Left-Column {
+  width: 5%;
+  height: 75%;
+  background-color: maroon;
+}
+.Ropes {
+  width: 90%;
+  height: 100%;
+}
+.Feed {
+  width: 100%;
+  height: 12.5%;
+  display: flex;
+}
+.Shorter {
+  width: 5%;
+  height: 100%;
+  background-color: cornflowerblue;
+}
+.Longer {
+  width: 95%;
+  height: 100%;
+  background-color: orange;
+}
+.Right-Column {
+  width: 5%;
+  height: 65%;
+}
+.Smaller {
+  width: 100%;
+  height: 40%;
+  background-color: lawngreen;
+}
+.Bigger {
+  width: 100%;
+  height: 60%;
+  background-color: cadetblue;
+}
+.Tip {
+  width: 100%;
+  height: 5%;
+  background-color: coral;
+}
+.Blockade {
+  width: 100%;
+  height: 20%;
+  display: flex;
+}
+.Brick {
+  width: 70%;
+  height: 100%;
+  background-color: fuchsia;
+}
+.Start {
+  width: 60%;
+  height: 100%;
+  background-color: darkolivegreen;
+}
+.Builds {
+  width: 100%;
+  height: 25%;
+  display: flex;
+}
+.Edges {
+  width: 30%;
+  height: 100%;
+}
+.Core {
+  width: 40%;
+  height: 100%;
+  background-color: salmon;
+}
+.Segment {
+  width: 35%;
+  height: 100%;
+  background-color: blue;
+}
+.Square {
+  width: 100%;
+  height: 45%;
+  background-color: cadetblue;
+  display: flex;
+}
+.Odd {
+  width: 100%;
+  height: 18%;
+  background-color: yellow;
+}
+.Clump {
+  width: 75%;
+  height: 100%;
+  background-color: orange;
+}
+.Remains {
+  width: 25%;
+  height: 100%;
+}
+.Batch {
+  width: 100%;
+  height: 50%;
+  display: flex;
+}
+.Tiny {
+  width: 100%;
+  height: 2%;
+  background-color: turquoise;
+}
+.Most {
+  width: 50%;
+  height: 100%;
+  background-color: violet;
+}
+.Big {
+  width: 100%;
+  height: 90%;
+  display: flex;
+}
+.Bit {
+  width: 20%;
+  height: 5%;
+  background-color: forestgreen;
+}
+.Window {
+  width: 100%;
+  height: 70%;
+  display: flex;
+}
+.Bottom {
+  width: 25%;
+  height: 25vh;
+}
